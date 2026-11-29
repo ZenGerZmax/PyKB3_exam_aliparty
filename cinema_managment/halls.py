@@ -28,7 +28,7 @@ def add_hall(halls):
 
 def show_halls(halls):
     if not halls:
-        print("Список кинозалов пуст.")
+        print("Список кинозалов пока пуст.")
         return
 
     print("\n--- Список кинозалов ---")
