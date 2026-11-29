@@ -15,7 +15,7 @@ def main():
     halls = []
     movies = []
 
-    while True:
+    print("Добро пожаловать в Cinema Management System!") while True:
         show_menu()
         choice = input("Выберите пункт меню: ").strip()
 
