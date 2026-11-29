@@ -35,7 +35,7 @@ def show_movies(movies):
         print("Список фильмов пуст.")
         return
 
-    print("\n--- Список фильмов ---")
+    print("\n=== Список фильмов ===")
     for movie in movies:
         print(
             f"ID: {movie['id']} | {movie['title']} | "
