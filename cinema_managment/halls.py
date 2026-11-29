@@ -15,15 +15,15 @@ def add_hall(halls):
         print("Ошибка: количество рядов и мест должно быть положительным числом.")
         return
 
-    next_id = max((hall["id"] for hall in halls), default=0) + 1
+    hall_id = len(halls) + 1
     hall = {
-        "id": next_id,
+        "id": hall_id,
         "name": name,
         "rows": rows,
         "seats_per_row": seats_per_row,
     }
     halls.append(hall)
-    print(f"Зал «{name}» (ID: {next_id}) добавлен.")
+    print(f"Зал «{name}» (ID: {hall_id}) добавлен.")
 
 
 def show_halls(halls):
