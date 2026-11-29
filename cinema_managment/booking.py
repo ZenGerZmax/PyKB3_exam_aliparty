@@ -48,3 +48,17 @@ def add_booking(bookings, sessions, halls):
     if not sessions:
         print("Ошибка: сеансов нет, бронировать нельзя.")
         return None
+
+def show_bookings(bookings, sessions):
+    """Вывести все бронирования вместе с информацией о сеансе."""
+    if not bookings:
+        print("Бронирований пока нет.")
+        return
+
+def cancel_booking(bookings):
+    """Запросить ID бронирования и удалить его, если оно существует."""
+    booking_id = read_int("ID бронирования для отмены: ")
+    booking = find_by_id(bookings, booking_id) if booking_id is not None else None
+    if booking is None:
+        print("Ошибка: бронирования с таким ID не существует.")
+        return False
