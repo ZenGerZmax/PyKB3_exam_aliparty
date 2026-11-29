@@ -42,3 +42,9 @@ def next_booking_id(bookings):
     if not bookings:
         return 1
     return max(booking["id"] for booking in bookings) + 1
+
+def add_booking(bookings, sessions, halls):
+    """Создать бронирование. Возвращает новую бронь или None при ошибке."""
+    if not sessions:
+        print("Ошибка: сеансов нет, бронировать нельзя.")
+        return None
