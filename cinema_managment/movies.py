@@ -32,7 +32,7 @@ def add_movie(movies):
 
 def show_movies(movies):
     if not movies:
-        print("Список фильмов пока пуст.")
+        print("Список фильмов пуст.")
         return
 
     print("\n--- Список фильмов ---")
